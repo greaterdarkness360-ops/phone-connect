@@ -212,7 +212,8 @@ class MainActivity : ComponentActivity() {
     private fun updateFullScreenIntentStatus() {
         needsFullScreenIntentPermission = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
             val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
-            !nm.canUseFullScreenIntent()
+            val allowed = nm.canUseFullScreenIntent()
+            !allowed
         } else {
             false
         }
