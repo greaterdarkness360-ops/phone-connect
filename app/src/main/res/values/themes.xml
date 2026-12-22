@@ -1,1 +1,16 @@
- 
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PhoneConnect" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF0B1020</item>
+        <item name="android:navigationBarColor">#FF0B1020</item>
+        <item name="android:windowBackground">#FF0B1020</item>
+    </style>
+
+    <style name="Theme.PhoneConnect.Alert" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#FF7F1D1D</item>
+        <item name="android:navigationBarColor">#FF1F0A0A</item>
+        <item name="android:windowBackground">#FF1F0A0A</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>

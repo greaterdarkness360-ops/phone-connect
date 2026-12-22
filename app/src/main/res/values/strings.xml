@@ -1,1 +1,16 @@
- 
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone Connect</string>
+    <string name="app_subtitle">by Natanael</string>
+
+    <string name="notif_channel_radar_name">Pemantauan Jarak BLE</string>
+    <string name="notif_channel_radar_desc">Notifikasi aktif saat Phone Connect memantau jarak antar HP</string>
+    <string name="notif_channel_alert_name">Peringatan Jarak Jauh</string>
+    <string name="notif_channel_alert_desc">Alarm layar penuh saat HP melewati batas jarak</string>
+
+    <string name="alert_title">Jarak Terlalu Jauh!</string>
+    <string name="action_i_know">Aku tau</string>
+    <string name="action_keep_ringing">Tetap bunyikan</string>
+    <string name="action_stop_alarm">Matikan alarm</string>
+    <string name="action_stop_radar">Hentikan Radar</string>
+</resources>
